@@ -1,0 +1,65 @@
+[gd_scene load_steps=2 format=3]
+
+[node name="Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 14
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Title" type="Label" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -300.0
+offset_right = 300.0
+offset_top = 120.0
+offset_bottom = 180.0
+text = "TRANSAM75: PS1 ROAD RAGE"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 42
+
+[node name="Start" type="Button" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -150.0
+offset_right = 150.0
+offset_top = 360.0
+offset_bottom = 420.0
+text = "Start"
+
+[node name="LevelSelect" type="OptionButton" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -150.0
+offset_right = 150.0
+offset_top = 440.0
+offset_bottom = 480.0
+
+[node name="Settings" type="Button" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -150.0
+offset_right = 150.0
+offset_top = 520.0
+offset_bottom = 580.0
+text = "Einstellungen"
+
+[node name="Credits" type="Label" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -300.0
+offset_right = 300.0
+offset_top = 820.0
+offset_bottom = 860.0
+text = "© 2025 – Parodie/Fanprojekt"
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("res://metal_loop.ogg")
+autoplay = true
+
+[node name="MenuScript" type="Node" parent="."]
+script = ExtResource("res://Menu.gd")

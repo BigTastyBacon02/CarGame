@@ -1,0 +1,43 @@
+config_version=5
+
+[application]
+config/name="TransAm75: PS1 Road Rage"
+run/main_scene="res://Menu.tscn"
+config/icon="res://icon.png"
+
+[display]
+window/size/viewport_width=1080
+window/size/viewport_height=1920
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep_height"
+
+[rendering]
+textures/default_filter=false
+textures/lod_threshold=0.0
+anti_aliasing/quality/msaa=0
+anti_aliasing/quality/use_taa=false
+environment/defaults/default_clear_color=Color(0,0,0,1)
+
+[input]
+ui_left={
+"deadzone": 0.5,
+"events": [ { "type": "key", "keycode": 16777231, "echo": false },
+            { "type": "joypad_button", "device": 0, "button_index": 14 } ]
+}
+ui_right={
+"deadzone": 0.5,
+"events": [ { "type": "key", "keycode": 16777233, "echo": false },
+            { "type": "joypad_button", "device": 0, "button_index": 15 } ]
+}
+ui_accept={
+"deadzone": 0.5,
+"events": [ { "type": "key", "keycode": 32, "echo": false } ]
+}
+boost={
+"deadzone": 0.5,
+"events": [ { "type": "key", "keycode": 66, "echo": false } ]
+}
+pause={
+"deadzone": 0.5,
+"events": [ { "type": "key", "keycode": 16777217, "echo": false } ]
+}
